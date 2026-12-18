@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0e121a">
+  <title>Projects · Filip Hyckenberg Backman</title>
+  <link rel="icon" href="assets/favicon.ico">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="projects-data.js"></script>
+  <script defer src="projects.js"></script>
+</head>
+<body>
+  <header class="header"><div class="shell header-inner">
+    <a class="brand" href="index.html">filip<span>.</span></a>
+    <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About me</a><a href="projects.html" aria-current="page">Projects</a></nav>
+  </div></header>
+  <main class="shell page projects-page">
+    <h1>Projects</h1>
+    <p class="subtitle">Academic projects and coursework.</p>
+    <div class="toolbar">
+      <div class="filter-group">
+        <label for="area">Area <select id="area"><option value="all">All areas</option></select></label>
+        <label for="sort">Sort by <select id="sort"><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select></label>
+      </div>
+      <div class="view-group"><span class="control-caption">View</span><div class="view-buttons" role="group" aria-label="Project layout">
+        <button type="button" class="view-btn" data-view="list" aria-pressed="false" title="List view"><span class="layout-icon list-icon" aria-hidden="true"><i></i><i></i><i></i></span><span>List</span></button>
+        <button type="button" class="view-btn" data-view="grid3" aria-pressed="true" title="Three projects per row"><span class="layout-icon three-icon" aria-hidden="true"><i></i><i></i><i></i></span><span>3</span></button>
+        <button type="button" class="view-btn" data-view="grid5" aria-pressed="false" title="Five projects per row"><span class="layout-icon five-icon" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>5</span></button>
+      </div></div>
+    </div>
+    <div class="results-line" id="results-count" aria-live="polite"></div>
+    <div class="project-grid grid3" id="project-grid"></div>
+    <noscript><p class="empty-state">Enable JavaScript to view project cards and filters.</p></noscript>
+  </main>
+  <footer class="footer"><div class="shell">Filip Hyckenberg Backman</div></footer>
+</body>
+</html>
