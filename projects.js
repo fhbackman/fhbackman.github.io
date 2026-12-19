@@ -1,4 +1,12 @@
 'use strict';
+(() => {
+  const script=document.createElement('script');
+  script.src='project-content.js';
+  script.onload=renderPage;
+  script.onerror=renderPage;
+  document.head.append(script);
+  function renderPage() {
+
 
 const area = document.querySelector('#area');
 const sort = document.querySelector('#sort');
@@ -27,6 +35,8 @@ function makeCard(project) {
   const preview=make('div','project-image');
   const img=make('img'); img.src=project.image; img.alt=project.imageAlt; img.loading='lazy';
   img.width=840; img.height=410;
+  img.style.objectFit='contain';
+  preview.style.background='#111a27';
   preview.append(img);
   const content=make('div','project-body');
   const meta=make('div','project-meta');
@@ -70,3 +80,6 @@ area.addEventListener('change',()=>{savePreference('area',area.value);render()})
 sort.addEventListener('change',()=>{savePreference('sort',sort.value);render()});
 viewButtons.forEach(button=>button.addEventListener('click',()=>setView(button.dataset.view)));
 render();
+
+  }
+})();
