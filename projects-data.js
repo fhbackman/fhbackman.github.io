@@ -4,7 +4,7 @@ const PROJECTS = [
   {
     id: 'cold-store-simulation',
     title: 'Cold store simulation',
-    repository: 'https://github.com/fhbackman/cold-store-simulation',
+    repository: 'https://github.com/fhbackman/cold_store_simulation',
     date: '2026-12',
     area: 'Simulation',
     type: 'Team project',
